@@ -1,4 +1,4 @@
-# Painel de Gestão de Projetos e Orçamento
+# Painel de Gestão de Projetos e Orçamentos
 
 Dashboard desenvolvido para análise estratégica de **orçamento, capital e distribuição de projetos por departamento**, permitindo uma visão executiva clara sobre investimentos e custos organizacionais.
 
@@ -7,7 +7,9 @@ O painel centraliza informações financeiras e operacionais para apoiar a **tom
 ---
 ![Dashboard](Dashboard.png)
 
-## Objetivo do Projeto:
+---
+
+## Objetivos do Projeto:
 
 Criar um dashboard interativo para:
 
@@ -38,7 +40,9 @@ Distribuição percentual do capital entre:
 - IT – 16%
 
 Permite identificar quais áreas concentram maior investimento.
+
 ---
+
 ### Orçamentos e Projetos:
 
 Ranking de projetos por orçamento:
@@ -55,6 +59,7 @@ Ranking de projetos por orçamento:
 - Market Research – 30K  
 
 Facilita a priorização de investimentos.
+
 ---
 ### Orçamento por Departamento:
 
@@ -67,6 +72,7 @@ Comparação visual entre departamentos:
 - IT – 90K  
 
 Permite identificar diferenças de alocação orçamentária.
+
 ---
 ### Tabela Analítica de Projetos:
 
@@ -79,7 +85,9 @@ Permite identificar diferenças de alocação orçamentária.
 - Capital Final
 
 Permite análise detalhada de viabilidade e retorno financeiro.
+
 ---
+
 ## Insights Estratégicos:
 
 - Sales possui maior orçamento atual.
@@ -89,13 +97,11 @@ Permite análise detalhada de viabilidade e retorno financeiro.
 
 ---
 
-##  Competências Demonstradas:
+## Aprendizado:
 
-- Análise Financeira
-- Business Intelligence
-- Criação de KPIs estratégicos
-- Visualização de dados executivos
-- Storytelling com dados
-- Modelagem e organização de dados
+Este projeto foi desenvolvido acompanhando a aula disponível neste vídeo: https://youtu.be/QBc2QJIWg1o?si=srq7HVRP9bta3QtO.
+Ao longo do projeto, aprofundei meus conhecimentos em conceitos e técnicas importantes 
+Recomendo fortemente para quem deseja evoluir seus estudos em Data Analytics e Business Intelligence.
 
 ---
+
